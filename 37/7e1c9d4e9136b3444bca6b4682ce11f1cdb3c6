@@ -1,0 +1,20 @@
+.github/workflows/tests.yaml
+  h_fa9a13b200bfc2 13,18,20
+go.mod
+  h_fa9a13b200bfc2 3,7
+go.sum
+  h_fa9a13b200bfc2 12-13
+pool_test.go
+  h_fa9a13b200bfc2 7,54-74,79-84,86,88-90,94-111,152-175,233-253,258-263,265,267-269,273-290,333-351,369-389,394-399,401,403-405,409-426,456-475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "377e1c9d4e9136b3444bca6b4682ce11f1cdb3c6",
+  "prompts": {},
+  "humans": {
+    "h_fa9a13b200bfc2": {
+      "author": "unly <unly.dev@posteo.me>"
+    }
+  }
+}
