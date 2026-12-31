@@ -1,10 +1,10 @@
 module github.com/unly/concurrency
 
-go 1.23
+go 1.25
 
 require (
 	github.com/stretchr/testify v1.10.0
-	github.com/unly/go-collections v0.4.0
+	github.com/unly/go-collections v0.4.1
 	go.uber.org/goleak v1.3.0
 )
 
